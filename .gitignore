@@ -1,0 +1,10 @@
+*.sfc
+*.smc
+*.bs
+*.st
+*.7z
+*.zip
+*.jsonl
+*.srm
+*.sav
+__pycache__/
